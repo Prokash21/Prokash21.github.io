@@ -14,6 +14,8 @@ organizations:
   url: https://www.sust.edu/departments/bmb
 - name: Bangladesh Medical University (BMU)
   url: https://www.bmu.ac.bd/
+- name: Baylor College of Medicine (BCM)
+  url: https://www.bcm.edu/
 
 # Short bio (displayed in user profile at end of posts)
 bio: I study the regulatory programs that drive cell behavior in cancer and the brain, pairing machine learning with experimental validation.
@@ -22,6 +24,7 @@ bio: I study the regulatory programs that drive cell behavior in cancer and the 
 interests:
 - Gene Expression and Regulation
 - Functional Genomics
+- Small Non-Coding RNAs
 - Cancer Biology
 - Single-Cell and Spatial Transcriptomics
 - Machine Learning and Deep Learning
@@ -34,7 +37,7 @@ education:
   courses:
   - course: Master of Science (M.Sc.) in Biochemistry and Molecular Biology
     institution: Shahjalal University of Science and Technology (SUST) [Thesis at BMU]
-    year: Aug 2025 - Feb 2027 (Expected)
+    year: Aug 2025 - Jan 2027 (Expected)
   - course: Bachelor of Science (B.Sc.) in Biochemistry and Molecular Biology (BMB)
     institution: Shahjalal University of Science and Technology (SUST) [Graduation Delayed Due to Covid-19 Pandemic]
     year: Feb 2020 - Jun 2025
@@ -79,7 +82,7 @@ highlight_name: true
 
 I am a Master's student in Biochemistry and Molecular Biology at Shahjalal University of Science and Technology (SUST), Sylhet. My research asks one question across different systems: which regulatory programs drive a cell's behavior, and what happens when they fail? To answer it, I pair machine learning with experimental validation.
 
-For my thesis at Bangladesh Medical University, I study the regulators of tumor cells in head and neck squamous cell carcinoma. I also work on other cancers there, from sample collection to histology, immunohistochemistry and qRT-PCR. Alongside this, I am exploring how gene expression shapes neuronal activity.
+For my thesis at Bangladesh Medical University, I study the regulators of tumor cells in head and neck squamous cell carcinoma. I also work on other cancers there, from sample collection to histology, immunohistochemistry and qRT-PCR. Alongside this, in a remote research collaboration with Baylor College of Medicine, I am testing whether genetically defined cell types improve forecasting of neural circuit activity in the mouse visual cortex.
 
 My research began with gene expression and regulation. I later brought machine learning and deep learning into my work to understand gene regulatory networks and the transcription factors that control them. I am especially interested in single-cell and spatial omics, which I use to uncover the mechanisms behind cancer and brain function.
 
