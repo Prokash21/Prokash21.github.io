@@ -16,7 +16,7 @@ organizations:
   url: https://www.bmu.ac.bd/
 
 # Short bio (displayed in user profile at end of posts)
-bio: I study the regulatory programs that drive cell behavior in cancer and the brain, pairing machine learning with experimental validation.
+bio: I study how cells control gene expression, and how these mechanisms shape cancer and brain function.
 
 # Interests to show in About widget
 interests:
@@ -78,11 +78,9 @@ email: "joy21.dev.pd@gmail.com"
 highlight_name: true
 ---
 
-I am a Master's student in Biochemistry and Molecular Biology at Shahjalal University of Science and Technology (SUST), Sylhet. My research asks one question across different systems: which regulatory programs drive a cell's behavior, and what happens when they fail? To answer it, I pair machine learning with experimental validation.
+I am a master's student in Biochemistry and Molecular Biology at Shahjalal University of Science and Technology (SUST), Sylhet. My research began with gene expression, asking which genes change under a given condition. It then moved to the regulators that control those changes, such as transcription factors and the gene regulatory networks they form. I want to understand the mechanisms by which cells control gene expression, and to use single-cell and spatial omics to study how these mechanisms shape cancer and brain function.
 
-For my thesis at Bangladesh Medical University, I study the regulators of tumor cells in head and neck squamous cell carcinoma. I also work on other cancers there, from sample collection to histology, immunohistochemistry and qRT-PCR. Alongside this, in a remote research collaboration, I am testing whether genetically defined cell types improve forecasting of neural circuit activity in the mouse visual cortex.
-
-My research began with gene expression and regulation. I later brought machine learning and deep learning into my work to understand gene regulatory networks and the transcription factors that control them. I am especially interested in single-cell and spatial omics, which I use to uncover the mechanisms behind cancer and brain function.
+For my master's thesis at Bangladesh Medical University, I used single-cell data to identify regulators of recurrence in head and neck squamous cell carcinoma, and I am now validating candidate genes in Bangladeshi patients by qRT-PCR. In a remote collaboration with Dr. Md. Abul Hassan Samee at Baylor College of Medicine, I am also testing whether genetically defined cell types improve forecasting of neural circuit activity in the mouse visual cortex.
 
 <!--# I am a masters research student at the department of BMB, SUST. I am working under supervision of <a href="https://scholar.google.com/citations?user=UsY6uSEAAAAJ&hl=en">Dr. Tanvir Hossain</a>. I have been contributing to several research projects and even worked remotely for a research project at [The University of Queensland](https://www.uq.edu.au/). Besides that, I work on a collaborative project on cancer genomics with BMU, Dhaka, under the supervision of <a href="https://scholar.google.com/citations?user=lAGY-V8AAAAJ&hl=en&authuser=1">Dr. S M Rashed Ul Islam</a>.
 
